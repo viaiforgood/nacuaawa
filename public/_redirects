@@ -5,3 +5,18 @@
 /en/run/* /en/hike/:splat 301
 /zh-TW/run /zh-TW/hike 301
 /zh-TW/run/* /zh-TW/hike/:splat 301
+
+# 301 Redirect old 2026-12-05 forum path to unified new path
+/posts/2026-12-05-nacuaa-inaugural-ai-education-research-career-forum /posts/2026-12-05-inaugural-ai-science-education-career-forum/ 301
+/posts/2026-12-05-nacuaa-inaugural-ai-education-research-career-forum/* /posts/2026-12-05-inaugural-ai-science-education-career-forum/ 301
+/zh-TW/posts/2026-12-05-nacuaa-inaugural-ai-education-research-career-forum /zh-TW/posts/2026-12-05-inaugural-ai-science-education-career-forum/ 301
+/zh-TW/posts/2026-12-05-nacuaa-inaugural-ai-education-research-career-forum/* /zh-TW/posts/2026-12-05-inaugural-ai-science-education-career-forum/ 301
+/zh-tw/posts/2026-12-05-nacuaa-inaugural-ai-education-research-career-forum /zh-TW/posts/2026-12-05-inaugural-ai-science-education-career-forum/ 301
+/zh-tw/posts/2026-12-05-nacuaa-inaugural-ai-education-research-career-forum/* /zh-TW/posts/2026-12-05-inaugural-ai-science-education-career-forum/ 301
+/zh-CN/posts/2026-12-05-nacuaa-inaugural-ai-education-research-career-forum /posts/2026-12-05-inaugural-ai-science-education-career-forum/ 301
+/zh-CN/posts/2026-12-05-nacuaa-inaugural-ai-education-research-career-forum/* /posts/2026-12-05-inaugural-ai-science-education-career-forum/ 301
+/zh-cn/posts/2026-12-05-nacuaa-inaugural-ai-education-research-career-forum /posts/2026-12-05-inaugural-ai-science-education-career-forum/ 301
+/zh-cn/posts/2026-12-05-nacuaa-inaugural-ai-education-research-career-forum/* /posts/2026-12-05-inaugural-ai-science-education-career-forum/ 301
+/en/posts/2026-12-05-nacuaa-inaugural-ai-education-research-career-forum /en/posts/2026-12-05-inaugural-ai-science-education-career-forum/ 301
+/en/posts/2026-12-05-nacuaa-inaugural-ai-education-research-career-forum/* /en/posts/2026-12-05-inaugural-ai-science-education-career-forum/ 301
+# END 2026-12-05 redirects
