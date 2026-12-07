@@ -364,6 +364,56 @@ const t = useTranslations(lang);
     </div>
 
     <div class="grid md:grid-cols-2 gap-6">
+      <!-- Notice: NACUAA Official Statement Condemning NYC Subway Assault on Jacky Liang (Dec 6, 2026) -->
+      <div class="bg-gradient-to-br from-slate-900 via-slate-900 to-amber-950/35 border border-amber-500/40 hover:border-amber-400/60 rounded-3xl p-7 flex flex-col justify-between transition-all group shadow-xl shadow-slate-950/40">
+        <div>
+          <div class="flex items-center gap-x-3 text-xs text-slate-400 mb-3 flex-wrap gap-y-1">
+            <span class="px-2.5 py-0.5 rounded-full bg-amber-500/15 text-amber-300 border border-amber-500/30 font-semibold">
+              {lang === 'en' ? 'Official Statement · NACUAA' : lang === 'zh-TW' ? '官方聲明 · 北美高校聯盟' : '官方声明 · 北美高校联盟'}
+            </span>
+            <span class="px-2 py-0.5 rounded-full bg-slate-800 text-slate-300 border border-slate-700 font-semibold">
+              {lang === 'en' ? 'Justice for Jacky Liang' : lang === 'zh-TW' ? '為梁先生發聲' : '为梁先生发声'}
+            </span>
+            <time datetime="2026-12-06">{lang === 'en' ? 'December 6, 2026' : '2026年12月6日'}</time>
+          </div>
+          <h3 class="font-bold text-lg text-white group-hover:text-amber-300 transition-colors leading-snug mb-3">
+            <a href={lang === 'en'
+              ? '/en/posts/2026-12-06-nacuaa-statement-condemning-nyc-subway-assault-jacky-liang/'
+              : lang === 'zh-TW'
+              ? '/zh-TW/posts/2026-12-06-nacuaa-statement-condemning-nyc-subway-assault-jacky-liang/'
+              : '/posts/2026-12-06-nacuaa-statement-condemning-nyc-subway-assault-jacky-liang/'}>
+              {lang === 'en'
+                ? 'Statement by the North America Chinese University Alumni Alliance Condemning the Fatal Assault on Jacky Liang and Calling for the Safety and Equal Protection of the Chinese Community'
+                : lang === 'zh-TW'
+                ? '北美高校聯盟關於強烈譴責紐約地鐵暴力襲擊、維護華人社區安全與權益的聲明'
+                : '北美高校联盟关于强烈谴责纽约地铁暴力袭击、维护华人社区安全与权益的声明'}
+            </a>
+          </h3>
+          <p class="text-slate-300 text-xs leading-relaxed line-clamp-3 mb-6">
+            {lang === 'en'
+              ? 'NACUAA condemns in the strongest terms the fatal Brooklyn subway assault on 42-year-old Chinese chef Jacky Liang, urges a thorough investigation into motive and bias, and calls for transit safety, language access, and equal protection for the Chinese community.'
+              : lang === 'zh-TW'
+              ? '北美高校聯盟（NACUAA）強烈譴責紐約布魯克林地鐵奪去華人廚師 Jacky Liang（梁先生）生命的暴力襲擊，敦促警方與檢方徹查經過與動機，呼籲切實保障夜間通勤安全，反對反亞裔歧視與一切暴力。'
+              : '北美高校联盟（NACUAA）强烈谴责纽约布鲁克林地铁夺去华人厨师 Jacky Liang（梁先生）生命的暴力袭击，敦促警方与检方彻查经过与动机，呼吁切实保障夜间通勤安全，反对反亚裔歧视与一切暴力。'}
+          </p>
+        </div>
+        <div class="flex flex-wrap items-center gap-4">
+          <a href={lang === 'en'
+            ? '/en/posts/2026-12-06-nacuaa-statement-condemning-nyc-subway-assault-jacky-liang/'
+            : lang === 'zh-TW'
+            ? '/zh-TW/posts/2026-12-06-nacuaa-statement-condemning-nyc-subway-assault-jacky-liang/'
+            : '/posts/2026-12-06-nacuaa-statement-condemning-nyc-subway-assault-jacky-liang/'}
+             class="inline-flex items-center gap-x-2 text-xs font-semibold text-amber-400 hover:text-amber-300">
+            <span>{lang === 'en' ? 'Read Full Statement' : lang === 'zh-TW' ? '閱讀聲明全文' : '阅读声明全文'}</span>
+            <i class="fa-solid fa-arrow-right text-[10px]"></i>
+          </a>
+          <a href="https://mp.weixin.qq.com/s/rtCFi3hOT5lIv6G4P4mbNA" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-x-1.5 text-xs font-semibold text-slate-400 hover:text-slate-200">
+            <i class="fa-brands fa-weixin text-[11px]"></i>
+            <span>{lang === 'en' ? 'WeChat Original' : lang === 'zh-TW' ? '微信原文' : '微信原文'}</span>
+          </a>
+        </div>
+      </div>
+
       <!-- Notice: NACUAA Inaugural AI Education, Research & Career Development Forum (Dec 5, 2026) -->
       <div class="bg-gradient-to-br from-blue-950/50 via-slate-900 to-indigo-950/40 border border-blue-500/40 hover:border-blue-400/60 rounded-3xl p-7 flex flex-col justify-between transition-all group shadow-xl shadow-blue-950/20">
         <div>
