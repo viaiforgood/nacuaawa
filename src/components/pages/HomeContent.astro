@@ -418,8 +418,8 @@ const t = useTranslations(lang);
       <div class="bg-gradient-to-br from-blue-950/50 via-slate-900 to-indigo-950/40 border border-blue-500/40 hover:border-blue-400/60 rounded-3xl p-7 flex flex-col justify-between transition-all group shadow-xl shadow-blue-950/20">
         <div>
           <div class="flex items-center gap-x-3 text-xs text-slate-400 mb-3 flex-wrap gap-y-1">
-            <span class="px-2.5 py-0.5 rounded-full bg-blue-600/20 text-blue-300 border border-blue-500/30 font-semibold">
-              {lang === 'en' ? 'Inaugural Forum · Dec 5' : lang === 'zh-TW' ? '首屆年度論壇 · 12月5日' : '首届年度论坛 · 12月5日'}
+            <span class="px-2.5 py-0.5 rounded-full bg-red-600/20 text-red-300 border border-red-500/30 font-semibold">
+              {lang === 'en' ? 'Video Replay Live · Dec 5' : lang === 'zh-TW' ? '錄像回放已上線 · 12月5日' : '录像回放已上线 · 12月5日'}
             </span>
             <span class="px-2 py-0.5 rounded-full bg-sky-500/10 text-sky-300 border border-sky-500/20 font-semibold">
               {lang === 'en' ? 'CSTU Milpitas + Zoom · Live EN Translation' : lang === 'zh-TW' ? '現場 + Zoom · 即時英文翻譯' : '现场 + Zoom · 实时英文翻译'}
@@ -441,10 +441,10 @@ const t = useTranslations(lang);
           </h3>
           <p class="text-slate-300 text-xs leading-relaxed line-clamp-3 mb-6">
             {lang === 'en'
-              ? 'Sat Dec 5, 2026 (13:00–17:00 PT | 16:00–20:00 ET | Sun 05:00–09:00 CST) at CSTU (1591 McCarthy Blvd, Milpitas, CA 95035) + Zoom (ID: 928 6632 9724, Passcode: 18970521). Hosted by NACUAA NorCal Chapter, co-organized by SF Chapter & AI Venture Club. Conducted in Chinese with live English translation.'
+              ? 'Full YouTube video replay is now live! Held on Sat Dec 5, 2026 at CSTU (Milpitas, CA) + Zoom. Hosted by NACUAA, co-organized by the San Francisco Chapter, NACUAA AI Venture & Impact Club & VI AI for Good Foundation. Featuring AI4EDU, AI4S, AI4Career & Panel Discussion.'
               : lang === 'zh-TW'
-              ? '12月5日（週六）13:00–17:00 PT｜16:00–20:00 ET｜次日 05:00–09:00 CST，矽谷 Milpitas CSTU 加州科技大學（1591 McCarthy Blvd） 現場 + Zoom 同步。北加州分會主辦，舊金山分會與 AI 創業公益俱樂部承辦，中文會議，提供即時英文翻譯，歡迎免費報名。'
-              : '12月5日（周六）13:00–17:00 PT｜16:00–20:00 ET｜次日 05:00–09:00 CST，硅谷 Milpitas CSTU 加州科技大学（1591 McCarthy Blvd） 现场 + Zoom 同步。北加州分会主办，旧金山分会与 AI 创业公益俱乐部承办，中文会议，提供实时英文翻译，欢迎免费报名。'}
+              ? '【錄像回放已上線】首屆北美華人 AI 科研、教育與職業發展論壇已於 12月5日圓滿舉行，完整 YouTube 錄像回放現已開放免費觀看！涵蓋 AI4EDU、AI4S、AI4Career 與 Panel 圓桌對話。'
+              : '【录像回放已上线】首届北美华人 AI 科研、教育与职业发展论坛已于 12月5日圆满举行，完整 YouTube 录像回放现已开放免费观看！涵盖 AI4EDU、AI4S、AI4Career 与 Panel 圆桌对话。'}
           </p>
         </div>
         <div class="flex flex-wrap items-center gap-4">
@@ -457,9 +457,13 @@ const t = useTranslations(lang);
             <span>{lang === 'en' ? 'Forum Details' : lang === 'zh-TW' ? '查看論壇詳情' : '查看论坛详情'}</span>
             <i class="fa-solid fa-arrow-right text-[10px]"></i>
           </a>
-          <a href="https://luma.com/72p758yx" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-x-1.5 text-xs font-semibold text-sky-400 hover:text-sky-300">
-            <i class="fa-solid fa-ticket text-[10px]"></i>
-            <span>{lang === 'en' ? 'RSVP on Luma' : 'Luma 报名'}</span>
+          <a href="https://youtu.be/UbTESY5_TuI" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-x-1.5 text-xs font-semibold text-red-400 hover:text-red-300">
+            <i class="fa-brands fa-youtube text-xs"></i>
+            <span>{lang === 'en' ? 'Watch YouTube Replay' : lang === 'zh-TW' ? '觀看 YouTube 回放' : '观看 YouTube 回放'}</span>
+          </a>
+          <a href="https://weixin.qq.com/sph/AgdIHvikW" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-x-1.5 text-xs font-semibold text-emerald-400 hover:text-emerald-300">
+            <i class="fa-brands fa-weixin text-xs"></i>
+            <span>{lang === 'en' ? 'WeChat Video' : lang === 'zh-TW' ? '微信視頻號回放' : '微信视频号回放'}</span>
           </a>
         </div>
       </div>
