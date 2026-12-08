@@ -364,6 +364,56 @@ const t = useTranslations(lang);
     </div>
 
     <div class="grid md:grid-cols-2 gap-6">
+      <!-- Notice: AI Safety & Security and Social Science Lecture (Dec 11, 2026) -->
+      <div class="bg-gradient-to-br from-sky-950/45 via-slate-900 to-indigo-950/45 border border-sky-500/45 hover:border-sky-400/70 rounded-3xl p-7 flex flex-col justify-between transition-all group shadow-xl shadow-sky-950/20">
+        <div>
+          <div class="flex items-center gap-x-3 text-xs text-slate-400 mb-3 flex-wrap gap-y-1">
+            <span class="px-2.5 py-0.5 rounded-full bg-sky-500/20 text-sky-300 border border-sky-500/35 font-semibold">
+              {lang === 'en' ? 'Upcoming · Dec 11' : lang === 'zh-TW' ? '即將舉行 · 12月11日' : '即将举行 · 12月11日'}
+            </span>
+            <span class="px-2 py-0.5 rounded-full bg-amber-500/15 text-amber-300 border border-amber-500/25 font-semibold">
+              {lang === 'en' ? 'Free Zoom Lecture' : lang === 'zh-TW' ? '開放免費 · Zoom 線上' : '开放免费 · Zoom 线上'}
+            </span>
+            <time datetime="2026-12-11">{lang === 'en' ? 'December 11, 2026' : '2026年12月11日'}</time>
+          </div>
+          <h3 class="font-bold text-lg text-white group-hover:text-sky-300 transition-colors leading-snug mb-3">
+            <a href={lang === 'en'
+              ? '/en/posts/2026-12-11-ai-safety-security-and-social-science-lecture/'
+              : lang === 'zh-TW'
+              ? '/zh-TW/posts/2026-12-11-ai-safety-security-and-social-science-lecture/'
+              : '/posts/2026-12-11-ai-safety-security-and-social-science-lecture/'}>
+              {lang === 'en'
+                ? 'From One Horse Leading to Ten Thousand Galloping: The Smarter AI Gets, the More We Need to Gather—and the More We Need Safety'
+                : lang === 'zh-TW'
+                ? '從一馬當先到萬馬奔騰：AI越聰明，人越要聚在一起，也越要守住安全'
+                : '从一马当先到万马奔腾：AI越聪明，人越要聚在一起，也越要守住安全'}
+            </a>
+          </h3>
+          <p class="text-slate-300 text-xs leading-relaxed line-clamp-3 mb-6">
+            {lang === 'en'
+              ? 'Fri, Dec 11, 2026, 12:30–1:30 PM PT (3:30–4:30 PM ET). Michael HUO (霍明旭) on Safety & Security: Safe AI and Safe Human–AI Collaboration; Tracy Li (李泉) on Social Science in the Age of AI.'
+              : lang === 'zh-TW'
+              ? '2026年12月11日（週五）美西 12:30–1:30 PM PT。霍明旭 (Michael HUO) 主講《Safety與Security：安全的AI與安全的人機協作》，李泉 (Tracy Li) 主講《AI時代的社交科學》。'
+              : '2026年12月11日（周五）美西 12:30–1:30 PM PT。霍明旭 (Michael HUO) 主讲《Safety与Security：安全的AI与安全的人机协作》，李泉 (Tracy Li) 主讲《AI时代的社交科学》。'}
+          </p>
+        </div>
+        <div class="flex flex-wrap items-center gap-4">
+          <a href={lang === 'en'
+            ? '/en/posts/2026-12-11-ai-safety-security-and-social-science-lecture/'
+            : lang === 'zh-TW'
+            ? '/zh-TW/posts/2026-12-11-ai-safety-security-and-social-science-lecture/'
+            : '/posts/2026-12-11-ai-safety-security-and-social-science-lecture/'}
+             class="inline-flex items-center gap-x-2 text-xs font-semibold text-sky-300 hover:text-sky-200">
+            <span>{lang === 'en' ? 'Lecture Details' : lang === 'zh-TW' ? '查看講座詳情' : '查看讲座详情'}</span>
+            <i class="fa-solid fa-arrow-right text-[10px]"></i>
+          </a>
+          <a href="https://luma.com/72p758yx" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-x-1.5 text-xs font-semibold text-amber-300 hover:text-amber-200">
+            <i class="fa-solid fa-calendar-check text-xs"></i>
+            <span>{lang === 'en' ? 'Register on Luma' : lang === 'zh-TW' ? 'Luma 報名' : 'Luma 报名'}</span>
+          </a>
+        </div>
+      </div>
+
       <!-- Notice: Year-End Startup & Nonprofit Legal & Tax Practical Seminar (Dec 12, 2026) -->
       <div class="bg-gradient-to-br from-amber-950/40 via-slate-900 to-blue-950/45 border border-amber-500/45 hover:border-amber-400/70 rounded-3xl p-7 flex flex-col justify-between transition-all group shadow-xl shadow-amber-950/20">
         <div>
