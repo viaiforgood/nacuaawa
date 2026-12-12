@@ -5,7 +5,7 @@ import BaseLayout from '../../../../layouts/BaseLayout.astro';
 <BaseLayout
   lang="zh-TW"
   title="從一馬當先到萬馬奔騰：AI越聰明，人越要聚在一起，也越要守住安全"
-  description="2026年12月11日（週五）美西 12:30–1:30 PM PT｜美東 3:30–4:30 PM ET。霍明旭 (Michael HUO) 主講《Safety與Security：安全的AI與安全的人機協作》，李泉 (Tracy Li) 主講《AI時代的社交科學》。Zoom 線上開放免費（Luma: https://luma.com/72p758yx）。"
+  description="【錄像回放與課件 PDF 已上線】2026年12月11日（週五）美西 12:30–1:30 PM PT｜美東 3:30–4:30 PM ET。霍明旭 (Michael HUO) 主講《Safety與Security：安全的AI與安全的人機協作》，李泉 (Tracy Li) 主講《AI時代的社交科學》。Zoom 線上開放免費（Luma: https://luma.com/72p758yx）。"
   path="/zh-TW/posts/2026-12-11-ai-safety-security-and-social-science-lecture/"
 >
   <div class="max-w-3xl mx-auto px-4 sm:px-6 py-10 md:py-16">
@@ -19,7 +19,7 @@ import BaseLayout from '../../../../layouts/BaseLayout.astro';
         <div class="flex items-center gap-x-3 text-xs text-slate-400 flex-wrap gap-y-2">
           <time datetime="2026-12-11" class="font-medium text-slate-300">2026年12月11日（週五）</time>
           <span>·</span>
-          <span class="px-2.5 py-0.5 rounded-full bg-sky-500/15 text-sky-300 border border-sky-500/30 font-semibold">開放免費 · Zoom 線上</span>
+          <span class="px-2.5 py-0.5 rounded-full bg-sky-500/15 text-sky-300 border border-sky-500/30 font-semibold">錄像回放與課件 PDF 已上線</span>
         </div>
         <h1 class="text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight text-white leading-tight">
           從一馬當先到萬馬奔騰：AI越聰明，人越要聚在一起，也越要守住安全
@@ -28,16 +28,40 @@ import BaseLayout from '../../../../layouts/BaseLayout.astro';
       </header>
 
       <div class="text-slate-300 text-base md:text-lg leading-relaxed space-y-6">
-        <div class="flex flex-wrap gap-3">
-          <a href="https://luma.com/72p758yx" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold text-sm transition-colors shadow-lg">
-            <span>Luma 一鍵報名</span>
-            <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
-          </a>
-          <a href="https://zoom.us/j/91970361097?pwd=Ik8ab1Y1ZCo1gnXa0D36J3psiLBCe6.1" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-sky-600 hover:bg-sky-500 text-white font-bold text-sm transition-colors shadow-lg">
-            <i class="fa-solid fa-video text-xs"></i>
-            <span>直接進入 Zoom 會議</span>
-          </a>
-        </div>
+        <section class="p-5 rounded-2xl bg-slate-900/80 border border-cyan-500/40 space-y-4">
+          <h2 class="text-lg sm:text-xl font-bold text-cyan-300">🎬 錄像回放與課件下載（YouTube · 微信視頻號 · PDF 課件）</h2>
+          <div class="aspect-video w-full overflow-hidden rounded-xl border border-slate-800 bg-black">
+            <iframe
+              class="w-full h-full"
+              src="https://www.youtube.com/embed/XylpIzpKJkU"
+              title="從一馬當先到萬馬奔騰：AI安全與社交科學講座 錄像回放"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen
+            ></iframe>
+          </div>
+          <div class="flex flex-wrap gap-2.5 text-xs sm:text-sm">
+            <a href="https://youtu.be/XylpIzpKJkU" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-red-600 hover:bg-red-500 text-white font-bold transition-colors">
+              <i class="fa-brands fa-youtube"></i>
+              <span>YouTube 錄像回放</span>
+            </a>
+            <a href="https://www.youtube.com/playlist?list=PLG4UUYcE6oTs" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-100 border border-slate-700 font-bold transition-colors">
+              <i class="fa-solid fa-list"></i>
+              <span>系列完整播放列表</span>
+            </a>
+            <a href="https://weixin.qq.com/sph/AYoLvPjo9" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold transition-colors">
+              <i class="fa-brands fa-weixin"></i>
+              <span>微信視頻號回放</span>
+            </a>
+            <a href="https://viaiforgood.org/media/2026-12-11-lecture/%E5%89%8D%E6%B2%BFAI%E5%AE%89%E5%85%A8%E4%B8%8E%E6%8E%A7%E5%88%B6%E9%98%B2%E7%BA%BF.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-cyan-500/15 hover:bg-cyan-500/25 text-cyan-200 border border-cyan-500/40 font-bold transition-colors">
+              <i class="fa-solid fa-file-pdf"></i>
+              <span>課件下載 1：《前沿AI安全與控制防線》(PDF)</span>
+            </a>
+            <a href="https://viaiforgood.org/media/2026-12-11-lecture/%E5%89%8D%E6%B2%BFAI%E5%AE%89%E5%85%A8%E4%B8%8E%E6%8E%A7%E5%88%B6%E6%9E%B6%E6%9E%84.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-amber-500/15 hover:bg-amber-500/25 text-amber-200 border border-amber-500/40 font-bold transition-colors">
+              <i class="fa-solid fa-file-pdf"></i>
+              <span>課件下載 2：《前沿AI安全與控制架構》(PDF)</span>
+            </a>
+          </div>
+        </section>
 
         <div class="flex justify-center">
           <img
