@@ -1,0 +1,110 @@
+---
+import BaseLayout from '../../../../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  lang="zh-TW"
+  title="確定性模型：判斷在邊緣，確定在核心｜AI原生智能體安全與合規系列"
+  description="NVIDIA Nemotron 3.5 Decision 剛剛發布，我們怎麼用它守住執行邊界。2026年12月26日（週六）美西 PST 17:30–18:30｜美東 EST 20:30–21:30｜台北/北京時間 12月27日 09:30–10:30，Michael Huo 主講。Zoom 線上全程免費（Luma: https://luma.com/qsl04fr2）。"
+  path="/zh-TW/posts/2026-12-26-deterministic-models-judgment-edge-certainty-core/"
+>
+  <div class="max-w-3xl mx-auto px-4 sm:px-6 py-10 md:py-16">
+    <a href="/zh-TW/posts/" class="inline-flex items-center gap-x-2 text-sm text-blue-400 hover:text-blue-300 mb-8 transition-colors">
+      <i class="fa-solid fa-arrow-left"></i>
+      <span>返回活動列表</span>
+    </a>
+
+    <article class="space-y-8">
+      <header class="border-b border-slate-800 pb-6 space-y-3">
+        <div class="flex items-center gap-x-3 text-xs text-slate-400 flex-wrap gap-y-2">
+          <time datetime="2026-12-26" class="font-medium text-slate-300">2026年12月26日（週六）</time>
+          <span>·</span>
+          <span class="px-2.5 py-0.5 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 font-semibold">AI原生智能體安全與合規系列</span>
+          <span class="px-2.5 py-0.5 rounded-full bg-sky-500/15 text-sky-300 border border-sky-500/30 font-semibold">線上 Zoom · 全程免費</span>
+        </div>
+        <h1 class="text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight text-white leading-tight">
+          確定性模型：判斷在邊緣，確定在核心
+        </h1>
+        <p class="text-base sm:text-lg font-semibold text-cyan-300">
+          NVIDIA Nemotron 3.5 Decision 剛剛發布，我們怎麼用它守住執行邊界
+        </p>
+        <p class="text-sm sm:text-base text-slate-400">
+          Deterministic Models: Judgment at the Edge, Certainty at the Core
+        </p>
+      </header>
+
+      <div class="text-slate-300 text-base md:text-lg leading-relaxed space-y-6">
+        <div class="flex flex-wrap gap-3">
+          <a href="https://luma.com/qsl04fr2" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold text-sm transition-colors shadow-lg">
+            <span>Luma 一鍵免費報名</span>
+            <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+          </a>
+          <a href="https://zoom.us/j/91970361097?pwd=Ik8ab1Y1ZCo1gnXa0D36J3psiLBCe6.1" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-sky-600 hover:bg-sky-500 text-white font-bold text-sm transition-colors shadow-lg">
+            <i class="fa-solid fa-video text-xs"></i>
+            <span>直接進入 Zoom 會議</span>
+          </a>
+          <a href="https://www.youtube.com/playlist?list=PLG4UUYcE6oTs" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-100 border border-slate-700 font-bold text-sm transition-colors">
+            <i class="fa-solid fa-list text-xs"></i>
+            <span>系列往期回放</span>
+          </a>
+        </div>
+
+        <section class="p-5 rounded-2xl bg-slate-900/70 border border-sky-500/30 space-y-2 text-sm sm:text-base text-slate-200">
+          <h2 class="text-lg sm:text-xl font-bold text-sky-300 mb-2">📅 時間與報名入會</h2>
+          <p><strong>日期：</strong>2026年12月26日（週六）</p>
+          <p><strong>美西（PST）：</strong>17:30 – 18:30 ｜ <strong>美東（EST）：</strong>20:30 – 21:30</p>
+          <p><strong>台北/北京時間（CST）：</strong>12月27日（週日）09:30 – 10:30</p>
+          <p><strong>形式：</strong>線上 Zoom（全程免費，歡迎轉發）</p>
+          <p><strong>Luma 報名：</strong><a href="https://luma.com/qsl04fr2" target="_blank" rel="noopener noreferrer" class="text-amber-300 underline hover:text-amber-200">https://luma.com/qsl04fr2</a></p>
+          <p><strong>Zoom 連結：</strong><a href="https://zoom.us/j/91970361097?pwd=Ik8ab1Y1ZCo1gnXa0D36J3psiLBCe6.1" target="_blank" rel="noopener noreferrer" class="text-sky-300 underline hover:text-sky-200 break-all">https://zoom.us/j/91970361097?pwd=Ik8ab1Y1ZCo1gnXa0D36J3psiLBCe6.1</a></p>
+          <p><strong>Meeting ID：</strong>919 7036 1097 ｜ <strong>Passcode：</strong>18970521</p>
+        </section>
+
+        <section class="p-5 rounded-2xl bg-slate-900/70 border border-cyan-500/30 space-y-3 text-sm sm:text-base text-slate-200">
+          <h2 class="text-lg sm:text-xl font-bold text-cyan-300">🧭 本講內容</h2>
+          <ul class="list-disc pl-5 space-y-2 text-slate-300">
+            <li>確定性模型到底是什麼，和機率模型的真實邊界在哪裡</li>
+            <li><strong>NVIDIA Nemotron 3.5 Decision</strong>：8B 決策模型，輸出固定選項機率，不生成文本</li>
+            <li><strong>Jev、Liquid d1、Perplexity Decider、Cloudflare Clef</strong> 等當前主要決策模型對比</li>
+            <li>智能體架構裡怎麼用這些模型做安全檢查、工具路由和升級決策</li>
+            <li>程式碼層確定性門控怎麼和機率決策模型配合：閾值、白名單、冪等、審計</li>
+            <li>實操要點：哪些步驟必須從智能體手裡拿回來寫成確定性規則</li>
+          </ul>
+          <p class="pt-2 text-cyan-200 font-semibold border-t border-slate-800">
+            不講概念堆砌，只講模型和執行邊界怎麼接上。
+          </p>
+        </section>
+
+        <section class="p-5 rounded-2xl bg-slate-900/70 border border-slate-800 space-y-2 text-sm sm:text-base text-slate-200">
+          <h2 class="text-lg sm:text-xl font-bold text-white">👥 適合人群</h2>
+          <p class="text-slate-300">正在做智能體落地、安全合規、Physical AI 系統的工程師和產品負責人。</p>
+        </section>
+
+        <section class="p-5 rounded-2xl bg-slate-900/70 border border-slate-800 space-y-4">
+          <h2 class="text-lg sm:text-xl font-bold text-white">🎙 主講嘉賓</h2>
+          <div class="p-4 rounded-2xl bg-slate-950/75 border border-sky-500/30 space-y-2.5">
+            <div class="flex items-center gap-3">
+              <img src="/images/2026-12-11-michael-huo.jpg" alt="霍明旭 (Michael Huo)" class="w-16 h-16 rounded-full object-cover border-2 border-sky-400 shrink-0" />
+              <div>
+                <h3 class="font-bold text-white text-base sm:text-lg">霍明旭 (Michael Huo)</h3>
+                <p class="text-xs sm:text-sm font-semibold text-sky-300">Principal Engineer &amp; System Architect</p>
+              </div>
+            </div>
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">28 年軟體與 AI 平台經驗；VI AI Foundation &amp; VI AI for Good Foundation 主席；校友鑑（Alumni Signal）主編；北卡浙大校友會創會理事副會長；北美高校聯盟北加州分會會長、AI 創業公益俱樂部主席。</p>
+          </div>
+        </section>
+
+        <section class="p-5 rounded-2xl bg-slate-900/70 border border-slate-800 space-y-2 text-sm sm:text-base text-slate-200">
+          <h2 class="text-lg sm:text-xl font-bold text-white">🏛 主辦與協辦單位</h2>
+          <ul class="list-disc pl-5 space-y-1 text-slate-300">
+            <li>VI AI Foundation &amp; VI AI for Good Foundation（唯愛智能基金會 &amp; 唯愛智能公益基金會）</li>
+            <li>Alumni Signal（校友鑑 · <a href="https://alumnisignal.com/zh-TW/events/2026-12-26-deterministic-models-judgment-edge-certainty-core/" target="_blank" rel="noopener noreferrer" class="text-cyan-300 underline">alumnisignal.com</a>）</li>
+            <li>North Carolina Zhejiang University Alumni Association &amp; Sister Alumni Associations（北卡浙大校友會及姊妹校友會）</li>
+            <li>NACUAA NorCal Chapter &amp; Sister Chapters（北美高校聯盟北加州分會及姊妹分會）</li>
+            <li>NACUAA AI Venture and Impact Club（北美高校聯盟 AI 創業公益俱樂部）</li>
+          </ul>
+        </section>
+      </div>
+    </article>
+  </div>
+</BaseLayout>
