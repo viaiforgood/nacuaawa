@@ -5,7 +5,7 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
 <BaseLayout
   lang="zh-CN"
   title="马到成功：创业与公益法务税务实务讲座｜从合规到实务 · 创业公司与公益组织年末要点"
-  description="2026年12月19日（周六）美西 6:30–8:00 PM PT。Moqi Liu 主讲《创业者最常见的九大误区》，Mike Nie 主讲《从 Peter Liang 到 Jacky Liang：用 AI 创立与运营反仇亚犯罪公益组织》，含联合问答。Zoom 线上开放免费（Luma: https://luma.com/eshqdcd7）。"
+  description="【录像回放与课件已上线】2026年12月19日（周六）美西 6:30–8:00 PM PT。Moqi Liu 主讲《创业者最常见的九大误区》，Mike Nie 主讲《从 Peter Liang 到 Jacky Liang：用 AI 创立与运营反仇亚犯罪公益组织》，含联合问答。Zoom 线上开放免费（Luma: https://luma.com/eshqdcd7）。"
   path="/posts/2026-12-12-startup-nonprofit-legal-tax-practical-seminar/"
 >
   <div class="max-w-3xl mx-auto px-4 sm:px-6 py-10 md:py-16">
@@ -19,7 +19,7 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
         <div class="flex items-center gap-x-3 text-xs text-slate-400 flex-wrap gap-y-2">
           <time datetime="2026-12-19" class="font-medium text-slate-300">2026年12月19日（周六）</time>
           <span>·</span>
-          <span class="px-2.5 py-0.5 rounded-full bg-amber-500/15 text-amber-300 border border-amber-500/30 font-semibold">开放免费 · Zoom 线上</span>
+          <span class="px-2.5 py-0.5 rounded-full bg-sky-500/15 text-sky-300 border border-sky-500/30 font-semibold">录像回放与课件已上线</span>
         </div>
         <h1 class="text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight text-white leading-tight">
           马到成功：创业与公益法务税务实务讲座｜从合规到实务 · 创业公司与公益组织年末要点
@@ -27,16 +27,36 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
       </header>
 
       <div class="text-slate-300 text-base md:text-lg leading-relaxed space-y-6">
-        <div class="flex flex-wrap gap-3">
-          <a href="https://luma.com/eshqdcd7" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold text-sm transition-colors shadow-lg">
-            <span>Luma 一键报名</span>
-            <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
-          </a>
-          <a href="https://zoom.us/j/91753381992?pwd=lUQspC4o3f1nEefmGdTV8ez0PKsbZO.1" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-sky-600 hover:bg-sky-500 text-white font-bold text-sm transition-colors shadow-lg">
-            <i class="fa-solid fa-video text-xs"></i>
-            <span>直接进入 Zoom 会议</span>
-          </a>
-        </div>
+        <section class="p-5 rounded-2xl bg-slate-900/80 border border-cyan-500/40 space-y-4">
+          <h2 class="text-lg sm:text-xl font-bold text-cyan-300">🎬 录像回放与课件下载（YouTube · 微信视频号 · 讲座课件）</h2>
+          <div class="aspect-video w-full overflow-hidden rounded-xl border border-slate-800 bg-black">
+            <iframe
+              class="w-full h-full"
+              src="https://www.youtube.com/embed/53CkK81YlW8"
+              title="马到成功：创业与公益法务税务实务讲座 录像回放"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen
+            ></iframe>
+          </div>
+          <div class="flex flex-wrap gap-2.5 text-xs sm:text-sm">
+            <a href="https://youtu.be/53CkK81YlW8" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-red-600 hover:bg-red-500 text-white font-bold transition-colors">
+              <i class="fa-brands fa-youtube"></i>
+              <span>YouTube 录像回放</span>
+            </a>
+            <a href="https://www.youtube.com/playlist?list=PLDuIGYQT1J0U" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-100 border border-slate-700 font-bold transition-colors">
+              <i class="fa-solid fa-list"></i>
+              <span>系列播放列表：创业公益从合规到实务</span>
+            </a>
+            <a href="https://weixin.qq.com/sph/AZdUMtRs5" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold transition-colors">
+              <i class="fa-brands fa-weixin"></i>
+              <span>微信视频号回放</span>
+            </a>
+            <a href="https://viaiforgood.org/media/2026-12-19-lecture/Go_Home_Safe_Tax_Planning_Ideas_Deck.pptx" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-cyan-500/15 hover:bg-cyan-500/25 text-cyan-200 border border-cyan-500/40 font-bold transition-colors">
+              <i class="fa-solid fa-file-powerpoint"></i>
+              <span>课件下载：Mike Nie《非营利组织税务规划实务》(PPTX)</span>
+            </a>
+          </div>
+        </section>
 
         <div class="flex justify-center">
           <img
