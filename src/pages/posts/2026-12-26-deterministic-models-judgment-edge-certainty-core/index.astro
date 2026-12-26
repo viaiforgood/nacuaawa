@@ -5,7 +5,7 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
 <BaseLayout
   lang="zh-CN"
   title="确定性模型：判断在边缘，确定在核心｜AI原生智能体安全与合规系列"
-  description="NVIDIA Nemotron 3.5 Decision 刚刚发布，我们怎么用它守住执行边界。2026年12月26日（周六）美西 PST 17:30–18:30｜美东 EST 20:30–21:30｜北京时间 12月27日 09:30–10:30，Michael Huo 主讲。Zoom 线上全程免费（Luma: https://luma.com/qsl04fr2）。"
+  description="NVIDIA Nemotron 3.5 Decision 发布后的边界与实操。2026年12月26日（周六）美西 PST 17:30–18:30｜美东 EST 20:30–21:30｜北京时间 12月27日 09:30–10:30，Michael Huo 主讲。Zoom 线上全程免费（Luma: https://luma.com/qsl04fr2）。"
   path="/posts/2026-12-26-deterministic-models-judgment-edge-certainty-core/"
 >
   <div class="max-w-3xl mx-auto px-4 sm:px-6 py-10 md:py-16">
@@ -26,7 +26,7 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
           确定性模型：判断在边缘，确定在核心
         </h1>
         <p class="text-base sm:text-lg font-semibold text-cyan-300">
-          NVIDIA Nemotron 3.5 Decision 刚刚发布，我们怎么用它守住执行边界
+          NVIDIA Nemotron 3.5 Decision 发布后的边界与实操
         </p>
         <p class="text-sm sm:text-base text-slate-400">
           Deterministic Models: Judgment at the Edge, Certainty at the Core
@@ -63,12 +63,12 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
         <section class="p-5 rounded-2xl bg-slate-900/70 border border-cyan-500/30 space-y-3 text-sm sm:text-base text-slate-200">
           <h2 class="text-lg sm:text-xl font-bold text-cyan-300">🧭 本讲内容</h2>
           <ul class="list-disc pl-5 space-y-2 text-slate-300">
-            <li>确定性模型到底是什么，和概率模型的真实边界在哪里</li>
-            <li><strong>NVIDIA Nemotron 3.5 Decision</strong>：8B 决策模型，输出固定选项概率，不生成文本</li>
-            <li><strong>Jev、Liquid d1、Perplexity Decider、Cloudflare Clef</strong> 等当前主要决策模型对比</li>
-            <li>智能体架构里怎么用这些模型做安全检查、工具路由和升级决策</li>
-            <li>代码层确定性门控怎么和概率决策模型配合：阈值、白名单、幂等、审计</li>
-            <li>实操要点：哪些步骤必须从智能体手里拿回来写成确定性规则</li>
+            <li>确定性模型是什么，和概率模型的真实边界在哪里</li>
+            <li><strong>Nemotron 3.5 Decision 发布后的关键事实</strong>：模型卡明确写明 Confidence 不是 calibrated probability of correctness；独立评测上的位置与校准偏差</li>
+            <li><strong>近十天更新</strong>：Jev 1.16、Perplexity Guardian 1 Decider、Gemini Decision 2、Drex Max v2.5 等</li>
+            <li><strong>Self Decision Distillation 论文要点</strong>：把 LLM 推理蒸馏成单次决策模型的做法与局限</li>
+            <li><strong>生产案例</strong>：LLM 负责理解与生成，代码负责所有必须正确的逻辑（金额、状态、权限、审计）</li>
+            <li><strong>智能体架构实操</strong>：决策模型做边缘判断，代码层做确定性门控（阈值、白名单、升级、fail-closed）</li>
           </ul>
           <p class="pt-2 text-cyan-200 font-semibold border-t border-slate-800">
             不讲概念堆砌，只讲模型和执行边界怎么接上。
@@ -90,7 +90,7 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
                 <p class="text-xs sm:text-sm font-semibold text-sky-300">Principal Engineer &amp; System Architect</p>
               </div>
             </div>
-            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">28 年软件与 AI 平台经验；VI AI Foundation &amp; VI AI for Good Foundation 主席；校友鉴（Alumni Signal）主编；北卡浙大校友会创会理事副会长；北美高校联盟北加州分会会长、AI 创业公益俱乐部主席。</p>
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">28 年软件与 AI 平台经验；VI AI Foundation &amp; VI AI for Good Foundation 主席；校友讯（Alumni Signal）主编；北卡浙大校友会创会理事副会长；北美高校联盟北加州分会会长、AI 创业公益俱乐部主席。</p>
           </div>
         </section>
 
@@ -98,7 +98,7 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
           <h2 class="text-lg sm:text-xl font-bold text-white">🏛 主办与协办单位</h2>
           <ul class="list-disc pl-5 space-y-1 text-slate-300">
             <li>VI AI Foundation &amp; VI AI for Good Foundation（唯爱智能基金会 &amp; 唯爱智能公益基金会）</li>
-            <li>Alumni Signal（校友鉴 · <a href="https://alumnisignal.com/events/2026-12-26-deterministic-models-judgment-edge-certainty-core/" target="_blank" rel="noopener noreferrer" class="text-cyan-300 underline">alumnisignal.com</a>）</li>
+            <li>Alumni Signal（校友讯 · <a href="https://alumnisignal.org/events/2026-12-26-deterministic-models-judgment-edge-certainty-core/" target="_blank" rel="noopener noreferrer" class="text-cyan-300 underline">alumnisignal.org</a>）</li>
             <li>Zhejiang University Alumni Association of North Carolina &amp; Sister Alumni Associations（北卡浙大校友会及姊妹校友会）</li>
             <li>NACUAA NorCal Chapter &amp; Sister Chapters（北美高校联盟北加州分会及姊妹分会）</li>
             <li>NACUAA AI Venture and Impact Club（北美高校联盟 AI 创业公益俱乐部）</li>
