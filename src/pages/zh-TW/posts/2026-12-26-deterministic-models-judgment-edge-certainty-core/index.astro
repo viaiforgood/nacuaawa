@@ -5,7 +5,7 @@ import BaseLayout from '../../../../layouts/BaseLayout.astro';
 <BaseLayout
   lang="zh-TW"
   title="確定性模型：判斷在邊緣，確定在核心｜AI原生智能體安全與合規系列"
-  description="NVIDIA Nemotron 3.5 Decision 發布後的邊界與實操。2026年12月26日（週六）美西 PST 17:30–18:30｜美東 EST 20:30–21:30｜台北/北京時間 12月27日 09:30–10:30，Michael Huo 主講。Zoom 線上全程免費（Luma: https://luma.com/qsl04fr2）。"
+  description="【錄像回放與課件 PDF 已上線】NVIDIA Nemotron 3.5 Decision 發布後的邊界與實操。2026年12月26日（週六）美西 PST 17:30–18:30｜美東 EST 20:30–21:30｜台北/北京時間 12月27日 09:30–10:30，Michael Huo 主講。Zoom 線上全程免費（Luma: https://luma.com/qsl04fr2）。"
   path="/zh-TW/posts/2026-12-26-deterministic-models-judgment-edge-certainty-core/"
 >
   <div class="max-w-3xl mx-auto px-4 sm:px-6 py-10 md:py-16">
@@ -20,7 +20,7 @@ import BaseLayout from '../../../../layouts/BaseLayout.astro';
           <time datetime="2026-12-26" class="font-medium text-slate-300">2026年12月26日（週六）</time>
           <span>·</span>
           <span class="px-2.5 py-0.5 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 font-semibold">AI原生智能體安全與合規系列</span>
-          <span class="px-2.5 py-0.5 rounded-full bg-sky-500/15 text-sky-300 border border-sky-500/30 font-semibold">線上 Zoom · 全程免費</span>
+          <span class="px-2.5 py-0.5 rounded-full bg-sky-500/15 text-sky-300 border border-sky-500/30 font-semibold">錄像回放與課件 PDF 已上線</span>
         </div>
         <h1 class="text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight text-white leading-tight">
           確定性模型：判斷在邊緣，確定在核心
@@ -34,20 +34,48 @@ import BaseLayout from '../../../../layouts/BaseLayout.astro';
       </header>
 
       <div class="text-slate-300 text-base md:text-lg leading-relaxed space-y-6">
-        <div class="flex flex-wrap gap-3">
-          <a href="https://luma.com/qsl04fr2" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold text-sm transition-colors shadow-lg">
-            <span>Luma 一鍵免費報名</span>
-            <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
-          </a>
-          <a href="https://zoom.us/j/91970361097?pwd=Ik8ab1Y1ZCo1gnXa0D36J3psiLBCe6.1" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-sky-600 hover:bg-sky-500 text-white font-bold text-sm transition-colors shadow-lg">
-            <i class="fa-solid fa-video text-xs"></i>
-            <span>直接進入 Zoom 會議</span>
-          </a>
-          <a href="https://www.youtube.com/playlist?list=PLG4UUYcE6oTs" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-100 border border-slate-700 font-bold text-sm transition-colors">
-            <i class="fa-solid fa-list text-xs"></i>
-            <span>系列往期回放</span>
-          </a>
-        </div>
+        <section class="p-5 rounded-2xl bg-slate-900/80 border border-cyan-500/40 space-y-4">
+          <h2 class="text-lg sm:text-xl font-bold text-cyan-300">🎬 錄像回放與課件下載（YouTube · 微信視頻號 · 4 份 PDF 課件）</h2>
+          <div class="aspect-video w-full overflow-hidden rounded-xl border border-slate-800 bg-black">
+            <iframe
+              class="w-full h-full"
+              src="https://www.youtube.com/embed/nEFEe0OTZdk"
+              title="AI原生智能體安全與合規系列 · 確定性模型：判斷在邊緣，確定在核心 錄像回放"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen
+            ></iframe>
+          </div>
+          <div class="flex flex-wrap gap-2.5 text-xs sm:text-sm">
+            <a href="https://youtu.be/nEFEe0OTZdk" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-red-600 hover:bg-red-500 text-white font-bold transition-colors">
+              <i class="fa-brands fa-youtube"></i>
+              <span>YouTube 錄像回放</span>
+            </a>
+            <a href="https://www.youtube.com/playlist?list=PLG4UUYcE6oTs" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-100 border border-slate-700 font-bold transition-colors">
+              <i class="fa-solid fa-list"></i>
+              <span>系列完整播放列表</span>
+            </a>
+            <a href="https://weixin.qq.com/sph/AEzud8lyN" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold transition-colors">
+              <i class="fa-brands fa-weixin"></i>
+              <span>微信視頻號回放</span>
+            </a>
+            <a href="https://viaiforgood.org/media/2026-12-26-lecture/%E8%BE%B9%E7%BC%98%E5%88%A4%E6%96%AD%E4%B8%8E%E4%BB%A3%E7%A0%81%E8%A3%81%E5%86%B3.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-cyan-500/15 hover:bg-cyan-500/25 text-cyan-200 border border-cyan-500/40 font-bold transition-colors">
+              <i class="fa-solid fa-file-pdf"></i>
+              <span>課件 1：《邊緣判斷與代碼裁決》(PDF)</span>
+            </a>
+            <a href="https://viaiforgood.org/media/2026-12-26-lecture/%E8%BE%B9%E7%BC%98%E5%88%A4%E6%96%AD%E4%B8%8E%E6%A0%B8%E5%BF%83%E7%A1%AE%E5%AE%9A.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-emerald-500/15 hover:bg-emerald-500/25 text-emerald-200 border border-emerald-500/40 font-bold transition-colors">
+              <i class="fa-solid fa-file-pdf"></i>
+              <span>課件 2：《邊緣判斷與核心確定》(PDF)</span>
+            </a>
+            <a href="https://viaiforgood.org/media/2026-12-26-lecture/AI%E5%86%B3%E7%AD%96%E6%A8%A1%E5%9E%8B%E6%9E%B6%E6%9E%84%E6%8C%87%E5%8D%97.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-amber-500/15 hover:bg-amber-500/25 text-amber-200 border border-amber-500/40 font-bold transition-colors">
+              <i class="fa-solid fa-file-pdf"></i>
+              <span>課件 3：《AI決策模型架構指南》(PDF)</span>
+            </a>
+            <a href="https://viaiforgood.org/media/2026-12-26-lecture/AI%E5%86%B3%E7%AD%96%E6%A8%A1%E5%9E%8B%E4%B8%8E%E7%B3%BB%E7%BB%9F%E4%B8%80%E7%9A%84%E5%B4%9B%E8%B5%B7.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-purple-500/15 hover:bg-purple-500/25 text-purple-200 border border-purple-500/40 font-bold transition-colors">
+              <i class="fa-solid fa-file-pdf"></i>
+              <span>課件 4：《AI決策模型與系統一的崛起》(PDF)</span>
+            </a>
+          </div>
+        </section>
 
         <section class="p-5 rounded-2xl bg-slate-900/70 border border-sky-500/30 space-y-2 text-sm sm:text-base text-slate-200">
           <h2 class="text-lg sm:text-xl font-bold text-sky-300 mb-2">📅 時間與報名入會</h2>
