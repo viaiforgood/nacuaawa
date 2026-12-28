@@ -1,22 +1,72 @@
-# Specific path redirects on sv.nacuaa.ai: /run -> /hike
-/run /hike 301
-/run/* /hike/:splat 301
-/en/run /en/hike 301
-/en/run/* /en/hike/:splat 301
-/zh-TW/run /zh-TW/hike 301
-/zh-TW/run/* /zh-TW/hike/:splat 301
+# Website ceased operation effective December 28, 2026 (Option A)
 
-# 301 Redirect old 2026-12-05 forum path to unified new path
-/posts/2026-12-05-nacuaa-inaugural-ai-education-research-career-forum /posts/2026-12-05-inaugural-ai-science-education-career-forum/ 301
-/posts/2026-12-05-nacuaa-inaugural-ai-education-research-career-forum/* /posts/2026-12-05-inaugural-ai-science-education-career-forum/ 301
-/zh-TW/posts/2026-12-05-nacuaa-inaugural-ai-education-research-career-forum /zh-TW/posts/2026-12-05-inaugural-ai-science-education-career-forum/ 301
-/zh-TW/posts/2026-12-05-nacuaa-inaugural-ai-education-research-career-forum/* /zh-TW/posts/2026-12-05-inaugural-ai-science-education-career-forum/ 301
-/zh-tw/posts/2026-12-05-nacuaa-inaugural-ai-education-research-career-forum /zh-TW/posts/2026-12-05-inaugural-ai-science-education-career-forum/ 301
-/zh-tw/posts/2026-12-05-nacuaa-inaugural-ai-education-research-career-forum/* /zh-TW/posts/2026-12-05-inaugural-ai-science-education-career-forum/ 301
-/zh-CN/posts/2026-12-05-nacuaa-inaugural-ai-education-research-career-forum /posts/2026-12-05-inaugural-ai-science-education-career-forum/ 301
-/zh-CN/posts/2026-12-05-nacuaa-inaugural-ai-education-research-career-forum/* /posts/2026-12-05-inaugural-ai-science-education-career-forum/ 301
-/zh-cn/posts/2026-12-05-nacuaa-inaugural-ai-education-research-career-forum /posts/2026-12-05-inaugural-ai-science-education-career-forum/ 301
-/zh-cn/posts/2026-12-05-nacuaa-inaugural-ai-education-research-career-forum/* /posts/2026-12-05-inaugural-ai-science-education-career-forum/ 301
-/en/posts/2026-12-05-nacuaa-inaugural-ai-education-research-career-forum /en/posts/2026-12-05-inaugural-ai-science-education-career-forum/ 301
-/en/posts/2026-12-05-nacuaa-inaugural-ai-education-research-career-forum/* /en/posts/2026-12-05-inaugural-ai-science-education-career-forum/ 301
-# END 2026-12-05 redirects
+# 1. Dec 28 ZJUAANC official termination notice -> zjuaanc.org
+/posts/2026-12-28-termination-of-partnerships-nacuaa-north-alpha-post https://zjuaanc.org/posts/2026-12-28-termination-of-partnerships-nacuaa-north-alpha-post/ 301
+/posts/2026-12-28-termination-of-partnerships-nacuaa-north-alpha-post/* https://zjuaanc.org/posts/2026-12-28-termination-of-partnerships-nacuaa-north-alpha-post/ 301
+/zh-TW/posts/2026-12-28-termination-of-partnerships-nacuaa-north-alpha-post https://zjuaanc.org/zh-tw/posts/2026-12-28-termination-of-partnerships-nacuaa-north-alpha-post/ 301
+/zh-TW/posts/2026-12-28-termination-of-partnerships-nacuaa-north-alpha-post/* https://zjuaanc.org/zh-tw/posts/2026-12-28-termination-of-partnerships-nacuaa-north-alpha-post/ 301
+/en/posts/2026-12-28-termination-of-partnerships-nacuaa-north-alpha-post https://zjuaanc.org/en/posts/2026-12-28-termination-of-partnerships-nacuaa-north-alpha-post/ 301
+/en/posts/2026-12-28-termination-of-partnerships-nacuaa-north-alpha-post/* https://zjuaanc.org/en/posts/2026-12-28-termination-of-partnerships-nacuaa-north-alpha-post/ 301
+
+# 2. Legacy Dec 5 forum alias -> viaiforgood.org canonical notice
+/posts/2026-12-05-nacuaa-inaugural-ai-education-research-career-forum https://viaiforgood.org/zh-CN/posts/2026-12-05-inaugural-ai-science-education-career-forum/ 301
+/posts/2026-12-05-nacuaa-inaugural-ai-education-research-career-forum/* https://viaiforgood.org/zh-CN/posts/2026-12-05-inaugural-ai-science-education-career-forum/ 301
+/zh-TW/posts/2026-12-05-nacuaa-inaugural-ai-education-research-career-forum https://viaiforgood.org/zh-TW/posts/2026-12-05-inaugural-ai-science-education-career-forum/ 301
+/zh-TW/posts/2026-12-05-nacuaa-inaugural-ai-education-research-career-forum/* https://viaiforgood.org/zh-TW/posts/2026-12-05-inaugural-ai-science-education-career-forum/ 301
+/en/posts/2026-12-05-nacuaa-inaugural-ai-education-research-career-forum https://viaiforgood.org/posts/2026-12-05-inaugural-ai-science-education-career-forum/ 301
+/en/posts/2026-12-05-nacuaa-inaugural-ai-education-research-career-forum/* https://viaiforgood.org/posts/2026-12-05-inaugural-ai-science-education-career-forum/ 301
+
+# 3. 4 legacy posts not hosted on viaiforgood.org -> viaiforgood.org notices index (prevent 404s)
+/posts/2026-08-19-four-clubs-announcement https://viaiforgood.org/zh-CN/posts/ 301
+/posts/2026-08-19-four-clubs-announcement/* https://viaiforgood.org/zh-CN/posts/ 301
+/zh-TW/posts/2026-08-19-four-clubs-announcement https://viaiforgood.org/zh-TW/posts/ 301
+/zh-TW/posts/2026-08-19-four-clubs-announcement/* https://viaiforgood.org/zh-TW/posts/ 301
+/en/posts/2026-08-19-four-clubs-announcement https://viaiforgood.org/posts/ 301
+/en/posts/2026-08-19-four-clubs-announcement/* https://viaiforgood.org/posts/ 301
+
+/posts/2026-08-27-golf-club-announcement https://viaiforgood.org/zh-CN/posts/ 301
+/posts/2026-08-27-golf-club-announcement/* https://viaiforgood.org/zh-CN/posts/ 301
+/zh-TW/posts/2026-08-27-golf-club-announcement https://viaiforgood.org/zh-TW/posts/ 301
+/zh-TW/posts/2026-08-27-golf-club-announcement/* https://viaiforgood.org/zh-TW/posts/ 301
+/en/posts/2026-08-27-golf-club-announcement https://viaiforgood.org/posts/ 301
+/en/posts/2026-08-27-golf-club-announcement/* https://viaiforgood.org/posts/ 301
+
+/posts/2026-09-17-nacuaa-washington-state-chapter-established https://viaiforgood.org/zh-CN/posts/ 301
+/posts/2026-09-17-nacuaa-washington-state-chapter-established/* https://viaiforgood.org/zh-CN/posts/ 301
+/zh-TW/posts/2026-09-17-nacuaa-washington-state-chapter-established https://viaiforgood.org/zh-TW/posts/ 301
+/zh-TW/posts/2026-09-17-nacuaa-washington-state-chapter-established/* https://viaiforgood.org/zh-TW/posts/ 301
+/en/posts/2026-09-17-nacuaa-washington-state-chapter-established https://viaiforgood.org/posts/ 301
+/en/posts/2026-09-17-nacuaa-washington-state-chapter-established/* https://viaiforgood.org/posts/ 301
+
+/posts/2026-12-06-nacuaa-statement-condemning-nyc-subway-assault-jacky-liang https://viaiforgood.org/zh-CN/posts/ 301
+/posts/2026-12-06-nacuaa-statement-condemning-nyc-subway-assault-jacky-liang/* https://viaiforgood.org/zh-CN/posts/ 301
+/zh-TW/posts/2026-12-06-nacuaa-statement-condemning-nyc-subway-assault-jacky-liang https://viaiforgood.org/zh-TW/posts/ 301
+/zh-TW/posts/2026-12-06-nacuaa-statement-condemning-nyc-subway-assault-jacky-liang/* https://viaiforgood.org/zh-TW/posts/ 301
+/en/posts/2026-12-06-nacuaa-statement-condemning-nyc-subway-assault-jacky-liang https://viaiforgood.org/posts/ 301
+/en/posts/2026-12-06-nacuaa-statement-condemning-nyc-subway-assault-jacky-liang/* https://viaiforgood.org/posts/ 301
+
+# 4. All old notifications & news lists -> viaiforgood.org corresponding locale
+/posts https://viaiforgood.org/zh-CN/posts/ 301
+/posts/ https://viaiforgood.org/zh-CN/posts/ 301
+/posts/* https://viaiforgood.org/zh-CN/posts/:splat 301
+/zh-TW/posts https://viaiforgood.org/zh-TW/posts/ 301
+/zh-TW/posts/ https://viaiforgood.org/zh-TW/posts/ 301
+/zh-TW/posts/* https://viaiforgood.org/zh-TW/posts/:splat 301
+/en/posts https://viaiforgood.org/posts/ 301
+/en/posts/ https://viaiforgood.org/posts/ 301
+/en/posts/* https://viaiforgood.org/posts/:splat 301
+
+/news https://viaiforgood.org/zh-CN/posts/ 301
+/news/* https://viaiforgood.org/zh-CN/posts/ 301
+/zh-TW/news https://viaiforgood.org/zh-TW/posts/ 301
+/zh-TW/news/* https://viaiforgood.org/zh-TW/posts/ 301
+/en/news https://viaiforgood.org/posts/ 301
+/en/news/* https://viaiforgood.org/posts/ 301
+
+# 5. Legacy media/PDF links -> viaiforgood.org
+/media/* https://viaiforgood.org/media/:splat 301
+
+# 6. All other legacy routes -> standalone discontinuation notice page
+/zh-TW/* /zh-TW/ 301
+/en/* /en/ 301
+/* / 301

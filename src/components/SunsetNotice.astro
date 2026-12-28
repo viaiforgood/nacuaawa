@@ -1,0 +1,225 @@
+---
+import '../styles/global.css';
+
+interface Props {
+  lang: 'zh-CN' | 'zh-TW' | 'en';
+}
+
+const { lang } = Astro.props;
+
+const copy = {
+  'zh-CN': {
+    htmlLang: 'zh-Hans',
+    pageTitle: '网站停止运营公告',
+    description: '本网站自 2026年12月28日 起正式停止运营与更新。请访问 zjuaanc.org 和 viaiforgood.org 了解详情，或自行搜索访问北美高校联盟（NACUAA）自有官方网站。',
+    badge: '正式公告',
+    heading: '网站停止运营公告',
+    greeting: '各位校友、社区伙伴及访客：',
+    intro: '本网站自 2026年12月28日 起正式停止运营与更新，不再维护任何页面内容或表单服务，亦与北美高校联盟（NACUAA）及其各分会、俱乐部无任何隶属或代表关系。',
+    bullets: [
+      {
+        label: '了解相关详情与最新动态',
+        text: '请访问北卡浙大校友会官网 zjuaanc.org 及唯爱智能公益基金会官网 viaiforgood.org。',
+      },
+      {
+        label: '查阅过往活动与讲座通知',
+        text: '本站历史活动与讲座通知已统一跳转至唯爱智能公益基金会官网通知页面。',
+      },
+      {
+        label: '查询北美高校联盟（NACUAA）信息',
+        text: '如需联系北美高校联盟或其各分会、俱乐部，请自行搜索并访问北美高校联盟自有的官方网站及官方渠道。',
+      },
+    ],
+    closing: '感谢您过往的关注与支持。',
+    date: '2026年12月28日',
+    btnZjuaanc: '访问 zjuaanc.org',
+    btnZjuaancNotice: '查看 ZJUAANC 正式公告',
+    btnViaiforgood: '访问 viaiforgood.org',
+    btnArchive: '历史通知归档',
+    zjuaancUrl: 'https://zjuaanc.org/',
+    zjuaancNoticeUrl: 'https://zjuaanc.org/posts/2026-12-28-termination-of-partnerships-nacuaa-north-alpha-post/',
+    viaiforgoodUrl: 'https://viaiforgood.org/zh-CN/',
+    archiveUrl: 'https://viaiforgood.org/zh-CN/posts/',
+  },
+  'zh-TW': {
+    htmlLang: 'zh-Hant',
+    pageTitle: '網站停止營運公告',
+    description: '本網站自 2026年12月28日 起正式停止營運與更新。請訪問 zjuaanc.org 與 viaiforgood.org 了解詳情，或自行搜尋訪問北美高校聯盟（NACUAA）自有官方網站。',
+    badge: '正式公告',
+    heading: '網站停止營運公告',
+    greeting: '各位校友、社區夥伴及訪客：',
+    intro: '本網站自 2026年12月28日 起正式停止營運與更新，不再維護任何頁面內容或表單服務，亦與北美高校聯盟（NACUAA）及其各分會、俱樂部無任何隸屬或代表關係。',
+    bullets: [
+      {
+        label: '了解相關詳情與最新動態',
+        text: '請訪問北卡浙大校友會官網 zjuaanc.org 及唯愛智能公益基金會官網 viaiforgood.org。',
+      },
+      {
+        label: '查閱過往活動與講座通知',
+        text: '本站歷史活動與講座通知已統一跳轉至唯愛智能公益基金會官網通知頁面。',
+      },
+      {
+        label: '查詢北美高校聯盟（NACUAA）資訊',
+        text: '如需聯繫北美高校聯盟或其各分會、俱樂部，請自行搜尋並訪問北美高校聯盟自有的官方網站及官方管道。',
+      },
+    ],
+    closing: '感謝您過往的關注與支持。',
+    date: '2026年12月28日',
+    btnZjuaanc: '訪問 zjuaanc.org',
+    btnZjuaancNotice: '查看 ZJUAANC 正式公告',
+    btnViaiforgood: '訪問 viaiforgood.org',
+    btnArchive: '歷史通知歸檔',
+    zjuaancUrl: 'https://zjuaanc.org/zh-tw/',
+    zjuaancNoticeUrl: 'https://zjuaanc.org/zh-tw/posts/2026-12-28-termination-of-partnerships-nacuaa-north-alpha-post/',
+    viaiforgoodUrl: 'https://viaiforgood.org/zh-TW/',
+    archiveUrl: 'https://viaiforgood.org/zh-TW/posts/',
+  },
+  en: {
+    htmlLang: 'en',
+    pageTitle: 'Website Discontinuation Notice',
+    description: 'Effective December 28, 2026, this website has permanently ceased operation. Please visit zjuaanc.org and viaiforgood.org for details, or independently search for NACUAA’s own official website.',
+    badge: 'Official Notice',
+    heading: 'Website Discontinuation Notice',
+    greeting: 'Dear Alumni, Community Partners, and Visitors,',
+    intro: 'Effective December 28, 2026, this website has permanently ceased operation and will no longer be updated or maintained. It is not affiliated with and does not represent the North America Chinese University Alumni Alliance (NACUAA) or any of its chapters or clubs.',
+    bullets: [
+      {
+        label: 'For details and ongoing community updates',
+        text: 'Please visit the Zhejiang University Alumni Association of North Carolina (zjuaanc.org) and the VI AI for Good Foundation (viaiforgood.org).',
+      },
+      {
+        label: 'Past event & lecture notices',
+        text: 'Previous event and lecture notifications from this site now redirect to the VI AI for Good Foundation notices archive.',
+      },
+      {
+        label: 'Looking for NACUAA',
+        text: 'If you are looking for the North America Chinese University Alumni Alliance (NACUAA) or its chapters and clubs, please independently search for and visit NACUAA’s own official website and channels.',
+      },
+    ],
+    closing: 'Thank you for your past interest and support.',
+    date: 'December 28, 2026',
+    btnZjuaanc: 'Visit zjuaanc.org',
+    btnZjuaancNotice: 'Read ZJUAANC Official Notice',
+    btnViaiforgood: 'Visit viaiforgood.org',
+    btnArchive: 'Past Notices Archive',
+    zjuaancUrl: 'https://zjuaanc.org/en/',
+    zjuaancNoticeUrl: 'https://zjuaanc.org/en/posts/2026-12-28-termination-of-partnerships-nacuaa-north-alpha-post/',
+    viaiforgoodUrl: 'https://viaiforgood.org/',
+    archiveUrl: 'https://viaiforgood.org/posts/',
+  },
+}[lang];
+---
+
+<!doctype html>
+<html lang={copy.htmlLang}>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{copy.pageTitle}</title>
+    <meta name="description" content={copy.description} />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#030712" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={copy.pageTitle} />
+    <meta property="og:description" content={copy.description} />
+  </head>
+  <body class="min-h-screen bg-slate-950 text-slate-200 antialiased flex items-center justify-center px-4 py-12">
+    <main class="w-full max-w-2xl">
+      <div class="rounded-3xl bg-slate-900/85 border border-amber-500/35 shadow-2xl p-6 sm:p-10 space-y-6">
+        <div class="flex items-center justify-between gap-4 flex-wrap border-b border-slate-800 pb-4">
+          <span class="inline-flex items-center px-3 py-1 rounded-full bg-amber-500/15 text-amber-300 border border-amber-500/35 text-xs font-semibold tracking-wide">
+            {copy.badge}
+          </span>
+          <nav aria-label="Language" class="inline-flex items-center gap-1 bg-slate-950/80 border border-slate-800 rounded-full p-1 text-xs">
+            <a
+              href="/"
+              class:list={[
+                'px-3 py-1 rounded-full transition-colors',
+                lang === 'zh-CN' ? 'bg-slate-800 text-white font-semibold' : 'text-slate-400 hover:text-white',
+              ]}
+            >
+              简体中文
+            </a>
+            <a
+              href="/zh-TW/"
+              class:list={[
+                'px-3 py-1 rounded-full transition-colors',
+                lang === 'zh-TW' ? 'bg-slate-800 text-white font-semibold' : 'text-slate-400 hover:text-white',
+              ]}
+            >
+              繁體中文
+            </a>
+            <a
+              href="/en/"
+              class:list={[
+                'px-3 py-1 rounded-full transition-colors',
+                lang === 'en' ? 'bg-slate-800 text-white font-semibold' : 'text-slate-400 hover:text-white',
+              ]}
+            >
+              English
+            </a>
+          </nav>
+        </div>
+
+        <h1 class="text-2xl sm:text-3xl font-bold tracking-tight text-white leading-tight">
+          {copy.heading}
+        </h1>
+
+        <div class="space-y-4 text-sm sm:text-base text-slate-300 leading-relaxed">
+          <p>{copy.greeting}</p>
+          <p class="text-slate-100 font-medium">{copy.intro}</p>
+
+          <ul class="space-y-3 pt-1 list-disc pl-5">
+            {copy.bullets.map((item) => (
+              <li>
+                <strong class="text-white">{item.label}：</strong>
+                <span>{item.text}</span>
+              </li>
+            ))}
+          </ul>
+
+          <p class="pt-1">{copy.closing}</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
+          <a
+            href={copy.zjuaancUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center px-4 py-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 text-sm font-bold transition-colors text-center"
+          >
+            {copy.btnZjuaanc} &rarr;
+          </a>
+          <a
+            href={copy.viaiforgoodUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center px-4 py-3 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-sm font-bold transition-colors text-center"
+          >
+            {copy.btnViaiforgood} &rarr;
+          </a>
+          <a
+            href={copy.zjuaancNoticeUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-amber-200 border border-amber-500/30 text-xs sm:text-sm font-semibold transition-colors text-center"
+          >
+            {copy.btnZjuaancNotice}
+          </a>
+          <a
+            href={copy.archiveUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 text-xs sm:text-sm font-semibold transition-colors text-center"
+          >
+            {copy.btnArchive}
+          </a>
+        </div>
+
+        <div class="pt-4 border-t border-slate-800 text-right text-xs sm:text-sm text-slate-400">
+          <time datetime="2026-12-28">{copy.date}</time>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
